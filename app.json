@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Unveiled",
+    "slug": "unveiled",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#09090a" },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.unveiled.app"
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#09090a" },
+      "package": "com.unveiled.app"
+    },
+    "plugins": ["expo-font"]
+  }
+}
